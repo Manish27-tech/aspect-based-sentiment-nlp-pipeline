@@ -1,0 +1,11 @@
+[project]
+name = "absa-nlp-pipeline"
+version = "1.0.0"
+description = "End-to-end aspect-based sentiment analysis pipeline for product reviews"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
