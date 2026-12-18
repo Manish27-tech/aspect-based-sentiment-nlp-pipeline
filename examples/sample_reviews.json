@@ -1,0 +1,18 @@
+[
+  {
+    "text": "The battery lasts all day, but the camera takes blurry photos. Delivery was very fast.",
+    "expected": {"battery": "positive", "camera": "negative", "delivery": "positive"}
+  },
+  {
+    "text": "The screen is bright and sharp. The price is too high. Customer service was very helpful.",
+    "expected": {"screen": "positive", "price": "negative", "service": "positive"}
+  },
+  {
+    "text": "The app crashes all the time and the packaging was torn and open.",
+    "expected": {"app": "negative", "packaging": "negative"}
+  },
+  {
+    "text": "The sound is loud and clear. The build feels solid and premium. The battery is 5000 mah.",
+    "expected": {"sound": "positive", "build": "positive", "battery": "neutral"}
+  }
+]
