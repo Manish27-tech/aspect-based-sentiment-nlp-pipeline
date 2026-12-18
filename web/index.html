@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aspect-Based Sentiment Analyzer</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <h1>Aspect-Based Sentiment Analyzer</h1>
+      <p class="sub">Paste a product review. The pipeline splits it into clauses, finds aspects and predicts sentiment for each aspect.</p>
+    </header>
+
+    <section class="panel">
+      <label for="review">Review text</label>
+      <textarea id="review" rows="5" placeholder="The battery lasts all day, but the camera takes blurry photos."></textarea>
+      <div class="row">
+        <button id="analyze" type="button">Analyze</button>
+        <button id="sample" type="button" class="ghost">Load sample</button>
+        <span id="status" class="status"></span>
+      </div>
+    </section>
+
+    <section id="summary" class="panel hidden">
+      <h2>Summary</h2>
+      <div id="overall" class="overall"></div>
+      <div id="aspects" class="chips"></div>
+    </section>
+
+    <section id="clauses" class="panel hidden">
+      <h2>Clause breakdown</h2>
+      <div id="clause-list" class="clause-list"></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
